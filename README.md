@@ -8,11 +8,6 @@
   <a href="https://github.com/dariusnik/lanferry/releases/latest/download/Lanferry.apk"><img src="art/t-android.png" alt="Download Lanferry for Android 11 and later" width="32%"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/dariusnik/lanferry/releases/latest"><img src="https://img.shields.io/github/v/release/dariusnik/lanferry?label=latest&color=2450CF" alt="Latest version"></a>
-  <a href="https://github.com/dariusnik/lanferry/releases"><img src="https://img.shields.io/github/release-date/dariusnik/lanferry?label=released&color=2450CF" alt="Release date"></a>
-</p>
-
 Lanferry moves photos, videos, folders and text between your own devices, or to a friend. Pair two devices once by scanning a code, and from then on they find each other: on the same Wi-Fi, or with each of them in a different country.
 
 ## What you can do with it
