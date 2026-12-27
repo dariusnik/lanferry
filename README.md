@@ -94,3 +94,12 @@ Lanferry tells you when there is one. What changed is in the [list of versions](
 
 **Something doesn't work. What now?**
 [Open an issue](https://github.com/dariusnik/lanferry/issues/new) and say which devices you use and what happened.
+
+## What it is written in
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/lang-dark.png">
+  <img src="art/lang-light.png" alt="Rust 58.4%, Swift 19.8%, Java 12.3%, Slint 7.1%, other 2.3%" width="100%">
+</picture>
+
+The part that sends and encrypts your files is Rust, the same on all three systems.
