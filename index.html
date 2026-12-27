@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; connect-src 'self' https: wss:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Lanferry</title>
+<link rel="stylesheet" href="guest.css?v=3141b11a7635">
+<main>
+<h1>Lanferry</h1>
+<svg viewBox="0 0 190 10" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M3 5q13-6 26 0t26 0 26 0 26 0 26 0 26 0 26 0"/></svg>
+<p id="who" role="status">Connecting…</p>
+<div id="here" hidden>
+<div id="files" hidden><h2>For you</h2><section id="list"></section></div>
+<h2>Send something</h2>
+<section>
+<button id="pick">Choose files</button>
+<input id="input" type="file" multiple hidden>
+<div id="sent" role="status"></div>
+</section>
+</div>
+<p class="lock" id="slow" hidden>These two networks allow no direct connection, so big files take very long. It is fast when both devices are on the same Wi-Fi. If your browser asks to reach devices on your network, allow it.</p>
+<p class="lock" id="lock" hidden>Encrypted between this browser and the other device. Nobody in between can read your files. Keep this page open until everything is done.</p>
+</main>
+<script type="module" src="guest.js?v=3141b11a7635"></script>
+</html>
