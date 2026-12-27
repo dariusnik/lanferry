@@ -1,0 +1,54 @@
+{
+   "apps": [
+      {
+         "appPermissions": {
+            "entitlements": [
+               "com.apple.security.application-groups"
+            ],
+            "privacy": {
+               "NSCameraUsageDescription": "Lanferry uses the camera to scan pairing codes, and papers that you turn into a PDF.",
+               "NSFaceIDUsageDescription": "Lanferry uses Face ID to open locked files, and to open the app if you turn on its lock.",
+               "NSLocalNetworkUsageDescription": "Lanferry sends files straight to your other devices when both are on the same Wi-Fi.",
+               "NSPhotoLibraryAddUsageDescription": "Lanferry adds received photos and videos to your gallery if you choose that in its settings.",
+               "NSPhotoLibraryUsageDescription": "Lanferry needs this to send your last photo when you ask for that in Shortcuts or with Siri."
+            }
+         },
+         "bundleIdentifier": "app.lanferry.ios",
+         "category": "utilities",
+         "developerName": "dariusnik",
+         "iconURL": "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/icon.png",
+         "localizedDescription": "Send photos, videos, folders and text straight between your iPhone, your PC and Android phones. No account, no cloud, no size limit.\n\nPair two devices once by scanning a code. From then on they find each other, on the same Wi-Fi or anywhere else. Everything is encrypted on the way.\n\n• Look into the folders of your PC and copy what you need\n• Copy on one device, paste on the other\n• Scan paper, sign it and send it\n• Leave things on a shelf that all your devices see\n• Lock a file, or let it disappear after a day\n\nThe apps for Windows and Android are at github.com/dariusnik/lanferry.",
+         "name": "Lanferry",
+         "screenshots": [
+            "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/iphone/home.png",
+            "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/iphone/paper.png",
+            "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/iphone/sign.png",
+            "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/iphone/convert.png"
+         ],
+         "subtitle": "Files straight between your PC and your phone.",
+         "tintColor": "#2563EB",
+         "versions": [
+            {
+               "buildVersion": "18",
+               "date": "2026-12-27",
+               "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.11.2/Lanferry.ipa",
+               "localizedDescription": "• Lanferry is much smaller now, and does everything it did before",
+               "minOSVersion": "16.0",
+               "size": 9338867,
+               "version": "0.11.2"
+            }
+         ]
+      }
+   ],
+   "description": "The official source of Lanferry for iPhone.",
+   "featuredApps": [
+      "app.lanferry.ios"
+   ],
+   "headerURL": "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/social.png",
+   "iconURL": "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/icon.png",
+   "name": "Lanferry",
+   "news": [],
+   "subtitle": "Files straight between your PC and your phone.",
+   "tintColor": "#2563EB",
+   "website": "https://github.com/dariusnik/lanferry"
+}

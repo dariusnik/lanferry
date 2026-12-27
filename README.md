@@ -59,7 +59,15 @@ Open the downloaded file. Android asks once whether your browser may install app
 <summary><b>iPhone: installing the IPA</b></summary>
 <br>
 
-Lanferry is not in the App Store. The IPA has to be signed with your own Apple account by a sideloading app, such as SideStore or Sideloadly. With a free Apple account you renew it every 7 days.
+Lanferry is not in the App Store. With [AltStore Classic](https://altstore.io) or [SideStore](https://sidestore.io) on your iPhone, open **[this page](https://dariusnik.github.io/lanferry/altstore/)** there and add Lanferry. New versions then arrive in the same place.
+
+Or add this source by hand:
+
+```
+https://raw.githubusercontent.com/dariusnik/lanferry/main/altstore.json
+```
+
+Other sideloading apps, such as Sideloadly, take the IPA itself. All of them sign Lanferry with your own Apple account. With a free account that lasts 7 days, and AltStore and SideStore renew it for you.
 </details>
 
 ## What happens to your files
