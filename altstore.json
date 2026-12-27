@@ -29,6 +29,15 @@
          "tintColor": "#2563EB",
          "versions": [
             {
+               "buildVersion": "19",
+               "date": "2026-12-27",
+               "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.11.3/Lanferry.ipa",
+               "localizedDescription": "• The same version as on your other devices.",
+               "minOSVersion": "16.0",
+               "size": 9338982,
+               "version": "0.11.3"
+            },
+            {
                "buildVersion": "18",
                "date": "2026-12-27",
                "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.11.2/Lanferry.ipa",
