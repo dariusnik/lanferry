@@ -17,7 +17,7 @@
          "category": "utilities",
          "developerName": "dariusnik",
          "iconURL": "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/icon.png",
-         "localizedDescription": "Send photos, videos, folders and text straight between your iPhone, your PC and Android phones. No account, no cloud, no size limit.\n\nPair two devices once by scanning a code. From then on they find each other, on the same Wi-Fi or anywhere else. Everything is encrypted on the way.\n\n• Look into the folders of your PC and copy what you need\n• Copy on one device, paste on the other\n• Scan paper, sign it and send it\n• Leave things on a shelf that all your devices see\n• Lock a file, or let it disappear after a day\n\nThe apps for Windows and Android are at github.com/dariusnik/lanferry.",
+         "localizedDescription": "Send photos, videos, files and text straight between your iPhone, your PC and Android phones. No account, no cloud, no size limit.\n\nPair two devices once by scanning a code. From then on they find each other, on the same Wi-Fi or anywhere else. Everything is encrypted on the way.\n\n• Look into the folders of your PC and copy what you need\n• Copy on one device, paste on the other\n• Scan paper, sign it and send it\n• Leave things on a shelf that all your devices see\n• Lock a file, or let it disappear after a day\n\nThe apps for Windows and Android are at github.com/dariusnik/lanferry.",
          "name": "Lanferry",
          "screenshots": [
             "https://raw.githubusercontent.com/dariusnik/lanferry/main/art/iphone/home.png",
@@ -28,6 +28,15 @@
          "subtitle": "Files straight between your PC and your phone.",
          "tintColor": "#2563EB",
          "versions": [
+            {
+               "buildVersion": "20",
+               "date": "2026-12-27",
+               "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.12.0/Lanferry.ipa",
+               "localizedDescription": "• After you choose photos or files, a menu now opens by itself: who gets it, when it goes, whether it disappears or stays locked there, smaller files and printing. Nothing leaves before you tap Send\n• The same choices when you share from another app, such as Photos\n• Sending whole folders is gone. Choose several files instead. Folders from your other devices still arrive\n• The app is about a third smaller, with the same icon\n• Safer pairing: two devices only pair when both can show the matching number. Devices that are paired already stay paired. To pair a new one, it needs version 0.10.1 or later",
+               "minOSVersion": "16.0",
+               "size": 6589714,
+               "version": "0.12.0"
+            },
             {
                "buildVersion": "19",
                "date": "2026-12-27",
