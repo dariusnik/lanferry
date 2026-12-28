@@ -29,6 +29,15 @@
          "tintColor": "#2563EB",
          "versions": [
             {
+               "buildVersion": "22",
+               "date": "2026-12-28",
+               "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.13.0/Lanferry.ipa",
+               "localizedDescription": "• A welcome tour: a paper boat sails past everything Lanferry can do. New devices see it once, and you can watch it again in the settings\n• An app that is several versions behind now goes straight to the newest one\n• \"Send with Lanferry\" in the Share menu is built in another way, because it did not open on some iPhones",
+               "minOSVersion": "16.0",
+               "size": 6890958,
+               "version": "0.13.0"
+            },
+            {
                "buildVersion": "21",
                "date": "2026-12-28",
                "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.12.1/Lanferry.ipa",
