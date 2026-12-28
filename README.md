@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/hero.png" alt="Lanferry on a PC and on a phone, with a paper boat carrying a document between them" width="100%">
+  <img src="art/hero.png" alt="Lanferry on a PC with five devices around it and on a phone, and a paper boat carrying a document" width="100%">
 </p>
 
 <p align="center">
@@ -10,9 +10,17 @@
 
 Lanferry moves photos, videos, folders and text between your own devices, or to a friend. Pair two devices once by scanning a code, and from then on they find each other: on the same Wi-Fi, or with each of them in a different country.
 
+<p align="center">
+  <img src="art/harbor.svg" alt="Paper boats carry files between a PC, phones, a tablet, a laptop and a friend's device" width="100%">
+</p>
+
 ## What you can do with it
 
 <table>
+<tr>
+<td width="50%"><img src="art/f-drop.png" alt="Dropping files on one of two devices in Lanferry for Windows"><br><b>Drop it on a device</b><br>All your devices float around your PC. Drop files on one of them, or tick several and send to all of them at once.</td>
+<td width="50%"><img src="art/f-tour.png" alt="Three stops of the welcome tour on a phone"><br><b>See what it can do in a minute</b><br>A paper boat takes you past everything the first time you open the app. Skip it, or watch it again later.</td>
+</tr>
 <tr>
 <td width="50%"><img src="art/f-shelf.png" alt="The shelf in Lanferry for Windows"><br><b>Leave something on the shelf</b><br>Put files and notes on a shelf that all your devices see, even when the one they came from is off.</td>
 <td width="50%"><img src="art/f-phone.png" alt="Scanning, signing and converting on an iPhone"><br><b>Scan, sign and convert</b><br>On iPhone, turn paper into a PDF, put your signature on it and send it. The Windows and iPhone apps also change photos, videos and PDFs into other formats.</td>
@@ -39,7 +47,7 @@ And also:
 2. On your PC, choose **Pair a device**. It shows a code.
 3. Scan the code with your phone, and check that both show the same number.
 
-Now drop a file on the window, or share it to Lanferry from any other app.
+Now drop a file on the water, or share it to Lanferry from any other app.
 
 <details>
 <summary><b>Windows: "Windows protected your PC"</b></summary>
