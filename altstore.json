@@ -29,6 +29,15 @@
          "tintColor": "#2563EB",
          "versions": [
             {
+               "buildVersion": "21",
+               "date": "2026-12-28",
+               "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.12.1/Lanferry.ipa",
+               "localizedDescription": "• New transfer stats on iPhone and Android: graphs for the day, week, month and year, how much went to and came from each device, the hours you share most, what it was, and your records\n• Two widgets for the home screen on iPhone and Android: send to a device with one tap, and see your last 7 days\n• Clear the cache in the settings on iPhone and Android. Your files, the history and your devices stay\n• Your devices show up beside the people when you share from another app, and \"Send with Lanferry\" is in the list below them\n• Checking the connection no longer says at times that a connected device is offline",
+               "minOSVersion": "16.0",
+               "size": 6843679,
+               "version": "0.12.1"
+            },
+            {
                "buildVersion": "20",
                "date": "2026-12-27",
                "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.12.0/Lanferry.ipa",
