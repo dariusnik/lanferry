@@ -45,7 +45,7 @@ And also:
 
 1. Download Lanferry on both devices.
 2. On your PC, choose **Pair a device**. It shows a code.
-3. Scan the code with your phone, and check that both show the same number.
+3. Scan the code with Lanferry on your phone, and check that both show the same number.
 
 Now drop a file on the water, or share it to Lanferry from any other app.
 

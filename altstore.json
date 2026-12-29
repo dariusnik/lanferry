@@ -29,6 +29,15 @@
          "tintColor": "#2563EB",
          "versions": [
             {
+               "buildVersion": "23",
+               "date": "2026-12-29",
+               "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.13.1/Lanferry.ipa",
+               "localizedDescription": "• A pairing code of its own: a round one that only Lanferry can read. A device with an older Lanferry types the short code, or updates first",
+               "minOSVersion": "16.0",
+               "size": 6925268,
+               "version": "0.13.1"
+            },
+            {
                "buildVersion": "22",
                "date": "2026-12-28",
                "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.13.0/Lanferry.ipa",
