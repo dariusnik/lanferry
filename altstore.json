@@ -29,6 +29,15 @@
          "tintColor": "#2563EB",
          "versions": [
             {
+               "buildVersion": "24",
+               "date": "2026-12-29",
+               "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.13.2/Lanferry.ipa",
+               "localizedDescription": "• The full symbols of the Windows app are on iPhone and Android too, in the app, the widgets, the Share menu and the welcome tour\n• Drawn devices in your list, the widgets and the Share menu of iPhone and Android: iPhones with an island, a notch or a home button, Android phones and PCs, with light and dark wallpapers\n• Smaller apps, with everything still in them",
+               "minOSVersion": "16.0",
+               "size": 6277984,
+               "version": "0.13.2"
+            },
+            {
                "buildVersion": "23",
                "date": "2026-12-29",
                "downloadURL": "https://github.com/dariusnik/lanferry/releases/download/v0.13.1/Lanferry.ipa",
