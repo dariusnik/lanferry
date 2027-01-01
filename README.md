@@ -86,6 +86,8 @@ Other sideloading apps, such as Sideloadly, take the IPA itself. All of them sig
 - **Updates are signed.** Lanferry only installs a new version if its signature is right.
 - **You see who tried.** The security log lists pairing attempts and devices that were turned away, and one button removes a lost phone from all your devices.
 
+The [privacy policy](PRIVACY.md) says in full what stays on your devices and which servers Lanferry asks.
+
 ## Questions
 
 **Is there a limit for the size of a file?**
